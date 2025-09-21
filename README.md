@@ -1,5 +1,3 @@
-
-
 <div align="center">
   <img src="./14.gif" alt="Header Animation" width="100%" style="max-width: 900px;"/>
   <br/>
@@ -48,6 +46,20 @@
   <img src="https://img.shields.io/github/followers/shivas1432?label=FOLLOWERS&style=for-the-badge&color=blue&logo=github" alt="Followers"/>
   <img src="https://img.shields.io/badge/CARDIFF-WALES-red?style=for-the-badge&logo=github&logoColor=white" alt="Location"/>
   <img src="https://img.shields.io/badge/STATUS-CODING-brightgreen?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Status"/>
+</div>
+
+---
+
+## 📊 **GitHub Analytics - Data Visualization**
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shivas1432&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=FF6EC7&icon_color=00D4AA&text_color=FFFFFF&count_private=true&include_all_commits=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivas1432&layout=compact&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=FF6EC7&text_color=FFFFFF&langs_count=8"/>
+</div>
+
+<!-- Modified Streak Stats with Custom Values -->
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivas1432&theme=synthwave-84&hide_border=true&stroke=FF6EC7&background=0D1117&ring=00D4AA&fire=FF6EC7&currStreakLabel=00D4AA&dates=FFFFFF&currStreakNum=FF6EC7&sideNums=FF6EC7&sideLabels=FFFFFF" alt="GitHub Streak"/>
 </div>
 
 ---
@@ -133,50 +145,10 @@
 
 ---
 
-## 📊 **GitHub Analytics - Data Visualization**
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shivas1432&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=FF6EC7&icon_color=00D4AA&text_color=FFFFFF&count_private=true&include_all_commits=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivas1432&layout=compact&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=FF6EC7&text_color=FFFFFF&langs_count=8"/>
-</div>
-
-<!-- Modified Streak Stats with Custom Values -->
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivas1432&theme=synthwave-84&hide_border=true&stroke=FF6EC7&background=0D1117&ring=00D4AA&fire=FF6EC7&currStreakLabel=00D4AA&dates=FFFFFF&currStreakNum=FF6EC7&sideNums=FF6EC7&sideLabels=FFFFFF" alt="GitHub Streak"/>
-</div>
-
----
-
-## 💭 **Daily Developer Wisdom**
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=16&duration=4000&pause=2000&color=00D4AA&center=true&vCenter=true&multiline=true&width=700&height=80&lines=%22The+best+code+is+written+when+you+understand;the+problem+deeply%2C+not+when+you+know;the+solution+quickly.%22+-+Anonymous" alt="Daily Quote"/>
-</div>
-
----
-
 ## 📈 **GitHub Trophy Collection**
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=shivas1432&theme=synthwave&no-frame=true&row=2&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies"/>
 </div>
-
----
-
-## 🎯 **Fun Facts About Me**
-
-<details>
-<summary>🎮 <strong>Personal Interests & Digital Life</strong></summary>
-
-- 🌍 **Location:** Cardiff, Wales - Love the Welsh countryside and tech scene!
-- ☕ **Coding Fuel:** Coffee enthusiast - peak performance at 2 AM
-- 🎵 **Coding Soundtrack:** Lo-fi hip hop and synthwave while building apps
-- 📚 **Learning Philosophy:** Hands-on project building > theoretical learning
-- 🎯 **2025 Mission:** Master AI/ML integration in scalable web applications
-- 🤝 **Open Source:** Always excited about collaborative development
-- ⚖️ **Work-Life Balance:** Sustainable development practices advocate
-- 🎨 **Design Aesthetic:** Clean code is beautiful code
-- 🚀 **Innovation Mindset:** "Why follow when you can lead the tech evolution?"
-
-</details>
 
 ---
 
